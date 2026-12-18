@@ -4,7 +4,7 @@
     "title": "歡迎使用小袁工具箱",
     "updatedAt": "2026-12-18"
   },
-  "version": 4,
+  "version": 5,
   "categories": [
     {
       "name": "虛擬定位",
@@ -16,7 +16,7 @@
         {
           "name": "GPS_JoyStick 中文_無廣告 v5.3.3",
           "url": "https://send.now/lpvnek6vm79g"
-        },
+        }
       ]
     },
     {
@@ -106,7 +106,7 @@
         {
           "name": "太極pokemod 外掛 v14.3.4",
           "url": "https://discovery.pokemod.dev/dl/pkmd/public"
-        },
+        }
       ]
     },
     {
@@ -317,7 +317,7 @@
         {
           "name": "FuckUnknownSourcesRestrictions",
           "url": "https://github.com/weixiansen574/FuckUnknownSourcesRestrictions/releases"
-        },
+        }
       ]
     }
   ]
