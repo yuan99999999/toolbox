@@ -4,7 +4,7 @@
     "title": "歡迎使用小袁工具箱",
     "updatedAt": "2026-12-18"
   },
-  "version": 3,
+  "version": 4,
   "categories": [
     {
       "name": "虛擬定位",
@@ -34,6 +34,10 @@
     {
       "name": "工具",
       "tools": [
+        {
+          "name": "RustDesk 遠端協助 v1.4.9",
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/rustdesk-1.4.9/rustdesk-1.4.9-aarch64-signed.apk"
+        },
         {
           "name": "工作資料夾 工作雙開工具 v2.7",
           "url": "https://play.google.com/store/apps/details?id=com.pluswork.app"
