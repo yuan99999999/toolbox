@@ -4,18 +4,18 @@
     "title": "歡迎使用小袁工具箱",
     "updatedAt": "2026-12-18"
   },
-  "version": 13,
+  "version": 14,
   "categories": [
     {
       "name": "虛擬定位",
       "tools": [
         {
           "name": "GPS_JoyStick 中文_無廣告 v5.3.4",
-          "url": "https://send.now/rtxs18bt2f4g"
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/tools-mirror/GPS-Joystick-5.3.4.apk"
         },
         {
           "name": "GPS_JoyStick 中文_無廣告 v5.3.3",
-          "url": "https://send.now/lpvnek6vm79g"
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/tools-mirror/GPS-Joystick-5.3.3.apk"
         }
       ]
     },
@@ -122,7 +122,7 @@
         },
         {
           "name": "HealthConnectHOOK HC檢測工具 v1.3.11",
-          "url": "https://peter.wvdesign.tw/apk/HealthConnectHOOK-V1.3.11.apk"
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/tools-mirror/HealthConnectHOOK-V1.3.11.apk"
         },
         {
           "name": "皮皮快走 HC增加步數 v1.3.5",
@@ -235,7 +235,7 @@
         },
         {
           "name": "小米阻擋系統更新 v1",
-          "url": "https://send.now/d6t7e5jo5t8x"
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/tools-mirror/MIUI-99.99.99.zip"
         },
         {
           "name": "key:Integrity-Box v48.2",
@@ -276,7 +276,7 @@
         },
         {
           "name": "工具-MockHider隱藏模擬位置 v1.9",
-          "url": "https://gofile.me/70xQp/xCXJ8EP4E"
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/tools-mirror/MockHider_v1.9.apk"
         },
         {
           "name": "工具-AppRetentionHook保APP",
