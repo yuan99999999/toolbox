@@ -4,7 +4,7 @@
     "title": "歡迎使用小袁工具箱",
     "updatedAt": "2026-12-18"
   },
-  "version": 5,
+  "version": 6,
   "categories": [
     {
       "name": "虛擬定位",
@@ -85,7 +85,7 @@
         },
         {
           "name": "報寶貝雷達 找座標位置 v2.3.32",
-          "url": "https://d.apkpure.com/b/XAPK/com.pkinfo.screencapture?version=latest"
+          "url": "https://play.google.com/store/apps/details?id=com.pkinfo.screencapture"
         },
         {
           "name": "Wecatch雷達 找座標位置 v.4.4.6",
