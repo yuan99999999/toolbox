@@ -1,20 +1,7 @@
 {
   "standard": {
-    "challengeRequired": false,
-    "versions": [
-      {
-        "version": "0.0.441",
-        "page": "https://www.apkmirror.com/apk/niantic-inc/pokemon-go/pokemon-go-0-441-2-release/"
-      },
-      {
-        "version": "0.0.439",
-        "page": "https://www.apkmirror.com/apk/niantic-inc/pokemon-go/pokemon-go-0-439-0-release/"
-      },
-      {
-        "version": "0.0.437",
-        "page": "https://www.apkmirror.com/apk/niantic-inc/pokemon-go/pokemon-go-0-437-0-release/"
-      }
-    ]
+    "challengeRequired": true,
+    "versions": []
   },
   "samsung": {
     "challengeRequired": true,
