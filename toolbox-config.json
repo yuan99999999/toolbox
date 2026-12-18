@@ -4,7 +4,7 @@
     "title": "歡迎使用小袁工具箱",
     "updatedAt": "2026-12-18"
   },
-  "version": 7,
+  "version": 8,
   "categories": [
     {
       "name": "虛擬定位",
@@ -93,7 +93,7 @@
         },
         {
           "name": "順狗shungo 外掛 v1.7.2",
-          "url": "https://shungo.app/"
+          "url": "https://shungo.app/shungo.apk"
         },
         {
           "name": "自動抓PGTools 外掛 v6.1.7",
