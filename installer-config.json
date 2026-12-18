@@ -4,7 +4,7 @@
     "body": "幫客人安裝專用。有 Root 時點下載會自動靜默安裝，安裝完刪除安裝檔。Magisk 模組刷入後需要重開機才生效。\n\nLINE / 電話：0908-329-637",
     "updatedAt": "2026-12-19"
   },
-  "version": 3,
+  "version": 4,
   "categories": [
     {
       "name": "寶可夢",
@@ -24,6 +24,51 @@
         {
           "name": "WeCatch 雷達 v4.4.6",
           "url": "https://github.com/daydreamer1223/WeCatch-Android/releases/download/v4.4.6/wecatch.apk"
+        }
+      ]
+    },
+    {
+      "name": "皮克敏",
+      "tools": [
+        {
+          "name": "PikminBloom 主程式 v159.1",
+          "url": "https://www.apkmirror.com/apk/scopely-explore-inc/pikmin-bloom/pikmin-bloom-walking-game-159-1-release/pikmin-bloom-walking-game-159-1-android-apk-download/"
+        },
+        {
+          "name": "HealthConnectHOOK HC檢測工具 v1.3.11",
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/tools-mirror/HealthConnectHOOK-V1.3.11.apk"
+        },
+        {
+          "name": "皮皮快走 HC增加步數 v1.3.5",
+          "url": "https://pikwalk-control.coco394.workers.dev/downloads/PikWalk-v1.3.5.apk"
+        },
+        {
+          "name": "EasyGPSMockStepHook HC工具 v1.1.1",
+          "url": "https://github.com/easytoolsstudio66/easytools_release/releases/download/stephook-v1.1.1/easygpsmock-stephook-1.1.1.apk"
+        },
+        {
+          "name": "Stepwriter 皮克敏花苗透視鏡 v0.15.3",
+          "url": "https://github.com/odyliao-lab/pikmin-control-center-releases/releases/download/seed-lens-v0.15.3/pikmin-seed-lens-0.15.3.apk"
+        },
+        {
+          "name": "PikSpot 座標剪貼簿規劃GPX路線 v1.2",
+          "url": "https://github.com/kizaki-R/PikSpot/releases/download/v1.2/PikSpot-v1.2.apk"
+        },
+        {
+          "name": "Stepwriter 增加步數工具 v1.0",
+          "url": "https://github.com/Reeky-ux/Stepwriter/releases/download/Stepwriter/Stepwriter.apk"
+        },
+        {
+          "name": "HealthConnect 健康計步（Play商店）",
+          "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.healthdata"
+        },
+        {
+          "name": "DeFit Fit增加步數（Play商店）",
+          "url": "https://play.google.com/store/apps/details?id=com.fitness.debugger&hl=zh_TW"
+        },
+        {
+          "name": "GoogleFit Fit計步（Play商店）",
+          "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.fitness&hl=zh_TW"
         }
       ]
     },
