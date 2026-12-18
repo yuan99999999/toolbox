@@ -17,18 +17,6 @@
           "name": "GPS_JoyStick 中文_無廣告 v5.3.3",
           "url": "https://send.now/lpvnek6vm79g"
         },
-        {
-          "name": "GPS_JoyStick 中文_無廣告 v5.3.2",
-          "url": "https://send.now/sjpwkjz31itk"
-        },
-        {
-          "name": "GPS_JoyStick 中文_無廣告 v5.3.0",
-          "url": "https://gofile.me/70xQp/lhNb2MS9H"
-        },
-        {
-          "name": "GPS_JoyStick 中文_無廣告 v4.3.2",
-          "url": "https://gofile.me/70xQp/wWzNsq2ro"
-        }
       ]
     },
     {
@@ -65,10 +53,6 @@
         {
           "name": "MT管理器 檔案工具 v2.26.12",
           "url": "https://pan.mt2.cn/apk/26120347"
-        },
-        {
-          "name": "愛玩機 綜合工具 v22.1.1.1",
-          "url": "https://doc.byyoung.top/guide/download"
         },
         {
           "name": "三星商店 三星專屬應用商店 v4.6.12.11",
@@ -123,14 +107,6 @@
           "name": "太極pokemod 外掛 v14.3.4",
           "url": "https://discovery.pokemod.dev/dl/pkmd/public"
         },
-        {
-          "name": "Regibot 外掛 v2.5.20",
-          "url": "https://api.samidrdm.uk/downloads/regibot-2.5.20.apk"
-        },
-        {
-          "name": "'黃星PGSharp_Root 外掛 v1.0.15",
-          "url": "https://www.pgsharp.com/dlpgsrt"
-        }
       ]
     },
     {
@@ -258,16 +234,8 @@
           "url": "https://github.com/LxyaoX/VexZygisk/releases/download/v2.2.0/VexZygisk-v2.2.0-770-1d35d50-release.zip"
         },
         {
-          "name": "OnyxZygisk v1.0.9",
-          "url": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.09/OnyxZygisk-v1.09-399-820b68b-release.zip"
-        },
-        {
           "name": "小米阻擋系統更新 v1",
           "url": "https://send.now/d6t7e5jo5t8x"
-        },
-        {
-          "name": "Ommega v1.7.18",
-          "url": "https://github.com/jiyin004-jpg/ommega/releases/"
         },
         {
           "name": "key:Integrity-Box v48.2",
@@ -280,22 +248,6 @@
         {
           "name": "KnoxPatch-Enhancer v0.4",
           "url": "https://github.com/salvogiangri/KnoxPatch/releases/download/v0.8.3/KnoxPatch-Enhancer-v0.4.zip"
-        },
-        {
-          "name": "ART_Uninstall v1.0.0",
-          "url": "https://github.com/zwajton/ART-downgrade/releases/download/v2/art_removal_v2.zip"
-        },
-        {
-          "name": "MagiskOnVMOSPro-app v5.1.1",
-          "url": "https://gitee.com/enmmmmmm/magisk-on-vmos-pro/releases/download/5.1.1-Fix/Magisk%20On%20VMOS%20Pro-5.1.1-Fix.apk"
-        },
-        {
-          "name": "Unlock-felica-pixel v2.3.2",
-          "url": "https://github.com/jjyao88/unlock-felica-pixel/releases/download/v2.3.2/unlock-felica-pixel.zip"
-        },
-        {
-          "name": "無限照片儲存空間 v1.0.0",
-          "url": "https://github.com/MeowDump/Unlimited-Photos-Storage/releases/download/v1/v1-Unlimited-Photos-Storage-05-05-2026.zip"
         },
         {
           "name": "一鍵隱藏ROOT環境網站-自行研究",
@@ -343,60 +295,12 @@
           "url": "https://github.com/Xposed-Modules-Repo/top.hookvip.pro/releases/"
         },
         {
-          "name": "工具-FreeMoe解鎖付費App",
-          "url": "https://github.com/Xposed-Modules-Repo/me.feimeng.vip/releases/"
-        },
-        {
-          "name": "工具-DisableFlagSecure強制螢幕截圖",
-          "url": "https://github.com/LSPosed/DisableFlagSecure/releases/"
-        },
-        {
-          "name": "工具-Hidden-Band-Info即時監控和記錄",
-          "url": "https://github.com/qpsk1234/Hidden-Band-Info/releases/"
-        },
-        {
           "name": "工具-LEINS通訊軟體LINE擴充",
           "url": "https://areteruhiro.github.io/LEINs/usage-zh-tw.html"
         },
         {
-          "name": "工具-歐加網路助手 v1.1.6",
-          "url": "https://wwp.lanzoup.com/iNB103gjkm9a"
-        },
-        {
-          "name": "工具-ColorOS",
-          "url": "https://github.com/suqi8/OShin/releases/"
-        },
-        {
-          "name": "工具FileTran",
-          "url": "https://github.com/yuliwen2003-max/FileTran-Android/releases/"
-        },
-        {
-          "name": "工具-168Helper",
-          "url": "https://github.com/yuliwen2003-max/168Helper_Release/releases"
-        },
-        {
           "name": "工具-多開AlwaysCreateUser",
           "url": "https://github.com/icepony/AlwaysCreateUser/releases/"
-        },
-        {
-          "name": "Pixel工具 CarrierIMSforPixel",
-          "url": "https://github.com/ryfineZ/carrier-ims-for-pixel/releases/"
-        },
-        {
-          "name": "Pixel工具-快速截圖 threefingerscreenshot",
-          "url": "https://github.com/Xposed-Modules-Repo/com.gemini.threefingerscreenshot/releases/"
-        },
-        {
-          "name": "網路工具-NSG-Tweaks",
-          "url": "https://github.com/h3nnes/nsg-tweaks/releases"
-        },
-        {
-          "name": "網路工具-5G-Proxy-Pro",
-          "url": "https://github.com/tokyoxpa3/5G-Proxy-Pro/releases/"
-        },
-        {
-          "name": "ESIM寫入工具-OpenEUICC",
-          "url": "https://github.com/tokyoxpa3/5G-Proxy-Pro/releases/"
         },
         {
           "name": "通話錄音-ShizuCallRecorder",
@@ -414,14 +318,6 @@
           "name": "FuckUnknownSourcesRestrictions",
           "url": "https://github.com/weixiansen574/FuckUnknownSourcesRestrictions/releases"
         },
-        {
-          "name": "oplus_ota_finder",
-          "url": "https://github.com/mhmdeve/oplus_ota_finder/releases"
-        },
-        {
-          "name": "愛蓁電信",
-          "url": "https://aizhen-93.github.io/Telecom/SpectrumInfo466_v1/Topics/azt_app.html"
-        }
       ]
     }
   ]
