@@ -4,7 +4,7 @@
     "title": "歡迎使用小袁工具箱",
     "updatedAt": "2026-12-18"
   },
-  "version": 6,
+  "version": 7,
   "categories": [
     {
       "name": "虛擬定位",
@@ -93,7 +93,7 @@
         },
         {
           "name": "順狗shungo 外掛 v1.7.2",
-          "url": "https://shungo.app/shungo.apk"
+          "url": "https://shungo.app/"
         },
         {
           "name": "自動抓PGTools 外掛 v6.1.7",
@@ -146,11 +146,11 @@
         },
         {
           "name": "AUTOCOOL 尋菇.種花.自動派遣.禮物座標 v1.6.6",
-          "url": "https://mushgo-control.coco394.workers.dev/downloads/AutoCool-v1.6.6.apk"
+          "url": "https://mushgo-control.coco394.workers.dev/"
         },
         {
           "name": "AUTOCOOL 種花助手 v2.4.1",
-          "url": "https://ac-planting-diagnostics.coco394.workers.dev/downloads/ac-planting-2.4.1.apk"
+          "url": "https://ac-planting-diagnostics.coco394.workers.dev/"
         },
         {
           "name": "GeoSim 虛擬定位 v2.4.1",
@@ -166,7 +166,7 @@
         },
         {
           "name": "PikminX 自動餵食 v3.2.2",
-          "url": "https://github.com/azusakawa/PikminX/releases/download/PikminX/PikminX-3.2.2.apk"
+          "url": "https://github.com/azusakawa/PikminX/releases"
         },
         {
           "name": "PikSpot 座標剪貼簿規劃GPX路線 v1.2",
