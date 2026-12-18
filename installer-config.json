@@ -1,0 +1,74 @@
+{
+  "announcement": {
+    "title": "小袁安裝檔",
+    "body": "幫客人安裝專用。有 Root 時點下載會自動靜默安裝，安裝完刪除安裝檔。Magisk 模組刷入後需要重開機才生效。\n\nLINE / 電話：0908-329-637",
+    "updatedAt": "2026-12-19"
+  },
+  "version": 1,
+  "categories": [
+    {
+      "name": "寶可夢",
+      "tools": [
+        {
+          "name": "PGTools 自動抓 v6.1.7",
+          "url": "https://assets-v2.pgtools.net/pgtools-6.1.7-7e1ff671eff577affd7b7200ad8ef999.apk"
+        },
+        {
+          "name": "PokeList 雷達 v1.3.18",
+          "url": "https://moonani.com/PokeList/PokeList.apk"
+        },
+        {
+          "name": "Pokemod 太極 v14.3.6",
+          "url": "https://discovery.pokemod.dev/dl/pkmd/public"
+        },
+        {
+          "name": "WeCatch 雷達 v4.4.6",
+          "url": "https://github.com/daydreamer1223/WeCatch-Android/releases/download/v4.4.6/wecatch.apk"
+        }
+      ]
+    },
+    {
+      "name": "必裝工具",
+      "tools": [
+        {
+          "name": "GPS Joystick 中文無廣告 v5.3.4",
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/tools-mirror/GPS-Joystick-5.3.4.apk"
+        },
+        {
+          "name": "HideMockLocation 隱藏模擬位置 v2.3.1",
+          "url": "https://github.com/auag0/HideMockLocation/releases/download/v2.3.1/app-release.apk"
+        },
+        {
+          "name": "Magisk v31.1",
+          "url": "https://raw.githubusercontent.com/yuan99999999/Magisk/main/Magisk-31.1(31100).apk"
+        },
+        {
+          "name": "XDowngrader 自由降版本 v1.1",
+          "url": "https://shiny.wvdesign.tw/file/modules/LSPosed/xdowngrader_v1.1.apk"
+        },
+        {
+          "name": "AppRetention 保後台 v5.2.2",
+          "url": "https://github.com/HChenX/AppRetention/releases/download/v.5.2.2/AppRetention-v5.2.2.2025021500._release.apk"
+        }
+      ]
+    },
+    {
+      "name": "Magisk模組",
+      "tools": [
+        {
+          "name": "LSPosed v1.10.2 (zygisk)",
+          "url": "https://github.com/yuan99999999/LSPosed/raw/main/LSPosed-v1.10.2-7182-zygisk-release.zip"
+        }
+      ]
+    },
+    {
+      "name": "路徑檔",
+      "tools": [
+        {
+          "name": "202312社群日花區路徑 by Carrie",
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/gpx-routes/202312-community-day-carrie.gpx"
+        }
+      ]
+    }
+  ]
+}
