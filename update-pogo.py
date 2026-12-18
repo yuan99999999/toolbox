@@ -11,7 +11,7 @@ for k,src in SOURCES.items():
         html=""
     versions=[];seen=set()
     for m in re.finditer(r'href="(/apk/niantic-inc/[^"]*?pokemon-go[^"]*?-(\d+)-(\d+)-(\d+)-release/)"',html):
-        v=f"0.{m.group(2)}.{m.group(3)}"
+        v=f"{m.group(2)}.{m.group(3)}.{m.group(4)}"
         if v in seen: continue
         seen.add(v); versions.append({"version":v,"page":"https://www.apkmirror.com"+m.group(1)})
         if len(versions)>=3: break
