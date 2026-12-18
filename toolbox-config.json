@@ -4,7 +4,7 @@
     "title": "歡迎使用小袁工具箱",
     "updatedAt": "2026-12-18"
   },
-  "version": 9,
+  "version": 10,
   "categories": [
     {
       "name": "虛擬定位",
@@ -65,11 +65,11 @@
       "tools": [
         {
           "name": "PokémonGO 商店版（最新版）",
-          "url": "https://www.apkmirror.com/apk/niantic-inc/pokemon-go/"
+          "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo"
         },
         {
           "name": "PokémonGO 三星版（最新版）",
-          "url": "https://www.apkmirror.com/apk/niantic-inc/pokemon-go-samsung-galaxy-apps-version/"
+          "url": "https://galaxystore.samsung.com/detail/com.nianticlabs.pokemongo.ares"
         },
         {
           "name": "亮晶晶點擊 自動化處理批量交換 v2026/10/22",
