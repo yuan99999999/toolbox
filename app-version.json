@@ -1,9 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "1.32",
-  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.32.apk",
-  "notes": "開啟小袁工具箱自動檢測更新，有新版跳出更新訊息，按立即更新即可下載安裝。"
+  "versionCode": 34,
+  "versionName": "1.33",
+  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.33.apk",
+  "forceUpdate": true,
+  "notes": "此版起支援強制更新：有新版時必須更新才能繼續使用。"
 }
+
 
 
 
