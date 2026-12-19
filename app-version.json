@@ -1,9 +1,9 @@
 {
-  "versionCode": 43,
-  "versionName": "1.42",
-  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.42.apk",
+  "versionCode": 44,
+  "versionName": "1.43",
+  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.43.apk",
   "forceUpdate": true,
-  "notes": "圖示質感升級"
+  "notes": "圖示改低調"
 }
 
 
