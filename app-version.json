@@ -1,7 +1,14 @@
 {
-  "versionCode": 38,
-  "versionName": "1.37",
-  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.37.apk",
+  "versionCode": 39,
+  "versionName": "1.38",
+  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.38.apk",
   "forceUpdate": true,
-  "notes": "新增捷徑分頁（WebView、Google Chrome、Google Play 服務）；更新安裝檔安裝後自動移除。"
+  "notes": "捷徑改開商店更新頁。"
 }
+
+
+
+
+
+
+
