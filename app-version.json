@@ -1,9 +1,9 @@
 {
-  "versionCode": 40,
-  "versionName": "1.39",
-  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.39.apk",
+  "versionCode": 41,
+  "versionName": "1.40",
+  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.40.apk",
   "forceUpdate": true,
-  "notes": "統一卡片尺寸。"
+  "notes": "卡片改小尺寸"
 }
 
 
