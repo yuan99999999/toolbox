@@ -1,7 +1,14 @@
 {
-  "versionCode": 35,
-  "versionName": "1.34",
-  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.34.apk",
+  "versionCode": 36,
+  "versionName": "1.35",
+  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.35.apk",
   "forceUpdate": true,
-  "notes": "資訊頁新增設備資訊顯示：設備名稱、機型、系統、記憶體、儲存空間、ART 版本、CPU ABI 與 ROOT 狀態。"
+  "notes": "移除檢查更新卡，開啟自動檢測更新。"
 }
+
+
+
+
+
+
+
