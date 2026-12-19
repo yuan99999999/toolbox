@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "1.35",
-  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.35.apk",
+  "versionCode": 37,
+  "versionName": "1.36",
+  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.36.apk",
   "forceUpdate": true,
-  "notes": "移除檢查更新卡，開啟自動檢測更新。"
+  "notes": "寶可夢頁新增讀取進度條。"
 }
 
 
