@@ -4,7 +4,7 @@
     "body": "幫客人安裝專用。有 Root 時點下載會自動靜默安裝，安裝完刪除安裝檔。Magisk 模組刷入後需要重開機才生效。\n\nLINE / 電話：0908-329-637",
     "updatedAt": "2026-12-19"
   },
-  "version": 6,
+  "version": 7,
   "categories": [
     {
       "name": "寶可夢",
@@ -18,8 +18,8 @@
           "url": "https://assets-v2.pgtools.net/pgtools-6.1.7-7e1ff671eff577affd7b7200ad8ef999.apk"
         },
         {
-          "name": "PokeList 雷達 v1.3.18",
-          "url": "https://moonani.com/PokeList/PokeList.apk"
+          "name": "PokeList 雷達 v1.3.18 中文版",
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/installer-files/PokeList-zh-1.3.18.apk"
         },
         {
           "name": "WeCatch 雷達 v4.4.6",

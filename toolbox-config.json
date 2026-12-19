@@ -4,7 +4,7 @@
     "title": "歡迎使用小袁工具箱",
     "updatedAt": "2026-12-19"
   },
-  "version": 15,
+  "version": 16,
   "categories": [
     {
       "name": "虛擬定位",
@@ -80,8 +80,8 @@
           "url": "https://assets.pgtools.net/data-hub-2.4.0.apk"
         },
         {
-          "name": "Pokelist雷達 搜尋iv100座標位置 v1.3.18",
-          "url": "https://moonani.com/PokeList/PokeList.apk"
+          "name": "Pokelist雷達 搜尋iv100座標位置 v1.3.18 中文版",
+          "url": "https://github.com/yuan99999999/toolbox/releases/download/installer-files/PokeList-zh-1.3.18.apk"
         },
         {
           "name": "報寶貝雷達 找座標位置 v2.3.32",
