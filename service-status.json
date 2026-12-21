@@ -1,0 +1,15 @@
+[
+  {"name": "Xiaomi EDL Authorization", "price": "00.00", "online": false},
+  {"name": "Xiaomi FRP Unlock", "price": "00.00", "online": false},
+  {"name": "Xiaomi Instant Bootloader Unlock", "price": "00.00", "online": false},
+  {"name": "Xiaomi Fastboot to EDL", "price": "00.00", "online": false},
+  {"name": "Xiaomi MediaTek Flash V5", "price": "00.00", "online": false},
+  {"name": "Xiaomi MediaTek V5 New Security", "price": "00.00", "online": false},
+  {"name": "Xiaomi MediaTek Flash V6", "price": "00.00", "online": false},
+  {"name": "Xiaomi MediaTek V6 New Security", "price": "00.00", "online": false},
+  {"name": "Xiaomi Unlock Mi Account Worldwide — Instant Service", "price": "00.00", "online": true},
+  {"name": "Xiaomi Unlock Mi Account Worldwide — Regular", "price": "00.00", "online": true},
+  {"name": "Xiaomi Check Info By IMEI", "price": "00.00", "online": true},
+  {"name": "Xiaomi Unlock Mi Account Indonesia — Instant", "price": "00.00", "online": false},
+  {"name": "Xiaomi Unlock Mi Account Panama — Instant", "price": "00.00", "online": false}
+]
