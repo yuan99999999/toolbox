@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "1.43",
-  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.43.apk",
+  "versionCode": 45,
+  "versionName": "1.44",
+  "apkUrl": "https://github.com/yuan99999999/toolbox/releases/download/app-downloads/XiaoyuanToolbox-v1.44.apk",
   "forceUpdate": true,
-  "notes": "圖示改低調"
+  "notes": "v1.44：新增裝置解鎖狀態"
 }
 
 
