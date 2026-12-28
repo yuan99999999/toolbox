@@ -1,6 +1,6 @@
 {
   "standard": {
-    "challengeRequired": false,
+    "challengeRequired": true,
     "versions": [
       {
         "version": "0.441.2",
